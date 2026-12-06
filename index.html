@@ -1,1 +1,535 @@
-我的第一个网页
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="张三 - 计算机科学与技术专业应届生，求职个人介绍网站。专注于后端开发，期待用代码解决真实问题。" />
+  <meta name="keywords" content="计算机,应届生,求职,个人介绍,后端开发,Java" />
+  <title>张三 · 个人介绍 | 计算机专业应届生</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ==================== 顶部导航 ==================== -->
+  <header class="site-header" id="header">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">
+        <span class="logo-mark">Z</span>
+        <span class="logo-text">张三<span class="logo-dot">.</span></span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#about" class="nav-link">关于我</a>
+        <a href="#education" class="nav-link">教育背景</a>
+        <a href="#skills" class="nav-link">专业技能</a>
+        <a href="#projects" class="nav-link">项目经历</a>
+        <a href="#courses" class="nav-link">课程</a>
+        <a href="#certificates" class="nav-link">证书</a>
+        <a href="#contact" class="nav-link nav-cta">联系我</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ==================== 首屏 Hero ==================== -->
+    <section class="hero" id="home">
+      <div class="hero-bg">
+        <span class="hero-blob hero-blob-1"></span>
+        <span class="hero-blob hero-blob-2"></span>
+        <span class="hero-grid"></span>
+      </div>
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="badge-dot"></span>
+            2027 届 · 应届生 · 求职中
+          </div>
+          <h1 class="hero-title">
+            你好，我是 <span class="highlight">张三</span><br />
+            一名计算机专业的<span class="highlight">应届生</span>
+          </h1>
+          <p class="hero-subtitle">
+            专注于后端开发，热爱用技术解决真实问题。<br class="desktop-only" />
+            期待加入一个有成长空间的团队，从实际业务中持续提升自己。
+          </p>
+          <div class="hero-tags">
+            <span class="tag tag-primary">Java 后端</span>
+            <span class="tag tag-primary">Spring Boot</span>
+            <span class="tag tag-primary">MySQL</span>
+            <span class="tag tag-primary">Python</span>
+          </div>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">查看我的项目 <span class="btn-arrow">→</span></a>
+            <a href="resume.pdf" class="btn btn-outline" download>下载简历 <span class="btn-arrow">↓</span></a>
+          </div>
+          <div class="hero-contact">
+            <a href="mailto:zhangsan@example.com" class="contact-item">
+              <svg viewBox="0 0 24 24" class="icon"><path d="M3 6h18v12H3z"/><path d="m3 7 9 6 9-6"/></svg>
+              zhangsan@example.com
+            </a>
+            <span class="contact-divider"></span>
+            <a href="https://github.com/yourname" target="_blank" rel="noopener" class="contact-item">
+              <svg viewBox="0 0 24 24" class="icon"><path d="M12 2C6.5 2 2 6.5 2 12c0 4.4 2.9 8.2 6.8 9.5.5.1.7-.2.7-.5v-2c-2.8.6-3.4-1.2-3.4-1.2-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-4.9 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.8-2.4 4.6-4.6 4.9.4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A10 10 0 0 0 22 12c0-5.5-4.5-10-10-10z"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="profile-photo">
+            <div class="avatar-placeholder">
+              <svg viewBox="0 0 24 24" class="avatar-icon"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+              <span>上传头像<br />images/avatar.jpg</span>
+            </div>
+          </div>
+          <div class="profile-info">
+            <h2>张三</h2>
+            <p class="profile-role">计算机科学与技术 · 本科</p>
+            <div class="profile-divider"></div>
+            <ul class="profile-list">
+              <li><span>求职意向</span><strong>后端开发工程师</strong></li>
+              <li><span>期望城市</span><strong>深圳 / 广州 / 杭州</strong></li>
+              <li><span>所在地</span><strong>广东 · 广州</strong></li>
+              <li><span>邮箱</span><strong>zhangsan@example.com</strong></li>
+            </ul>
+            <a href="#contact" class="profile-btn">联系我 <span>→</span></a>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-down" aria-label="向下滚动">
+        <span class="scroll-line"></span>
+        <span class="scroll-text">SCROLL DOWN</span>
+      </a>
+    </section>
+
+    <!-- ==================== 关于我 ==================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-label">01 / ABOUT ME</span>
+          <h2 class="section-title">关于我</h2>
+          <p class="section-desc">简单介绍一下我自己</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>我是 XX 大学计算机科学与技术专业的一名应届毕业生，在校期间系统学习了数据结构、操作系统、计算机网络、数据库等核心课程，打下了扎实的计算机基础。</p>
+            <p>我比较喜欢动手实践，做过几个完整的小项目，从需求分析、设计到编码上线都自己走了一遍。这个过程让我明白，写代码只是第一步，能把问题解决好才是关键。</p>
+            <p>目前我在寻找后端开发方向的应届生岗位，希望能加入一个有成长空间的团队，从实际业务中继续提升自己。</p>
+            <div class="about-intent">
+              <div class="intent-icon">
+                <svg viewBox="0 0 24 24" class="icon"><path d="M20 7h-3V5a2 2 0 0 0-2-2H9a2 2 0 0 0-2 2v2H4a1 1 0 0 0-1 1v11a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1z"/><path d="M9 7V5h6v2"/></svg>
+              </div>
+              <div>
+                <strong>求职意向</strong>
+                <p>后端开发工程师 / Java 开发工程师 · 深圳 / 广州 / 杭州</p>
+              </div>
+            </div>
+          </div>
+          <div class="stats-grid">
+            <div class="stat-card">
+              <span class="stat-number" data-count="42">0</span>
+              <span class="stat-label">已修课程</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number" data-count="3">0</span>
+              <span class="stat-label">项目经历</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number" data-count="4">0</span>
+              <span class="stat-label">专业证书</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number" data-count="2">0</span>
+              <span class="stat-label">荣誉奖项</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 教育背景 ==================== -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-label">02 / EDUCATION</span>
+          <h2 class="section-title">教育背景</h2>
+          <p class="section-desc">我的学习经历</p>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-top">
+                <h3>XX 大学</h3>
+                <span class="timeline-date">2023.09 — 2027.06</span>
+              </div>
+              <p class="timeline-sub">计算机科学与技术 · 本科 · 计算机学院</p>
+              <p class="timeline-desc">系统学习数据结构、操作系统、计算机网络、数据库系统等专业核心课程，GPA 3.6/4.0（占位）。</p>
+              <div class="timeline-tags">
+                <span class="tag">校级三等奖学金</span>
+                <span class="tag">优秀学生干部</span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-top">
+                <h3>高中阶段</h3>
+                <span class="timeline-date">2020.09 — 2023.06</span>
+              </div>
+              <p class="timeline-sub">XX 中学 · 理科</p>
+              <p class="timeline-desc">奠定数学与逻辑基础，对计算机产生浓厚兴趣（占位，可删除此项）。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 专业技能 ==================== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-label">03 / SKILLS</span>
+          <h2 class="section-title">专业技能</h2>
+          <p class="section-desc">我掌握的技术与工具</p>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <div class="skill-card-head">
+              <div class="skill-icon skill-icon-blue">
+                <svg viewBox="0 0 24 24" class="icon"><path d="m8 8-4 4 4 4"/><path d="m16 8 4 4-4 4"/><path d="m14 4-4 16"/></svg>
+              </div>
+              <h3>编程语言</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item"><div class="skill-info"><span>Java</span><em>熟练</em></div><div class="skill-bar"><span style="--level:85%"></span></div></div>
+              <div class="skill-item"><div class="skill-info"><span>Python</span><em>熟悉</em></div><div class="skill-bar"><span style="--level:70%"></span></div></div>
+              <div class="skill-item"><div class="skill-info"><span>C / C++</span><em>了解</em></div><div class="skill-bar"><span style="--level:50%"></span></div></div>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card-head">
+              <div class="skill-icon skill-icon-purple">
+                <svg viewBox="0 0 24 24" class="icon"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+              </div>
+              <h3>前端技术</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item"><div class="skill-info"><span>HTML / CSS</span><em>熟悉</em></div><div class="skill-bar"><span style="--level:75%"></span></div></div>
+              <div class="skill-item"><div class="skill-info"><span>JavaScript</span><em>熟悉</em></div><div class="skill-bar"><span style="--level:70%"></span></div></div>
+              <div class="skill-item"><div class="skill-info"><span>Vue.js</span><em>了解</em></div><div class="skill-bar"><span style="--level:55%"></span></div></div>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card-head">
+              <div class="skill-icon skill-icon-green">
+                <svg viewBox="0 0 24 24" class="icon"><path d="M4 6h16v12H4z"/><path d="M8 10h.01M12 10h.01M16 10h.01M8 14h8"/></svg>
+              </div>
+              <h3>后端与框架</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item"><div class="skill-info"><span>Spring Boot</span><em>熟悉</em></div><div class="skill-bar"><span style="--level:70%"></span></div></div>
+              <div class="skill-item"><div class="skill-info"><span>Node.js</span><em>了解</em></div><div class="skill-bar"><span style="--level:55%"></span></div></div>
+              <div class="skill-item"><div class="skill-info"><span>MySQL</span><em>熟悉</em></div><div class="skill-bar"><span style="--level:75%"></span></div></div>
+              <div class="skill-item"><div class="skill-info"><span>Redis</span><em>了解</em></div><div class="skill-bar"><span style="--level:50%"></span></div></div>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card-head">
+              <div class="skill-icon skill-icon-orange">
+                <svg viewBox="0 0 24 24" class="icon"><path d="m8 8-4 4 4 4"/><path d="m16 8 4 4-4 4"/></svg>
+              </div>
+              <h3>工具与平台</h3>
+            </div>
+            <div class="skill-list skill-list-tags">
+              <span class="tag">Git</span>
+              <span class="tag">IDEA</span>
+              <span class="tag">VS Code</span>
+              <span class="tag">Linux</span>
+              <span class="tag">Nginx</span>
+              <span class="tag">Postman</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 项目经历 ==================== -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-label">04 / PROJECTS</span>
+          <h2 class="section-title">项目经历</h2>
+          <p class="section-desc">我做过的小项目</p>
+        </div>
+        <div class="projects-grid">
+
+          <article class="project-card">
+            <div class="project-top">
+              <div class="project-icon pi-1">
+                <svg viewBox="0 0 24 24" class="icon"><path d="M4 4h16v16H4z"/><path d="M4 9h16M9 9v11"/></svg>
+              </div>
+              <span class="project-time">2025.03 — 2025.06</span>
+            </div>
+            <h3>个人博客系统</h3>
+            <p class="project-role">独立开发</p>
+            <p class="project-desc">一个基于 Spring Boot + MySQL 的个人博客，支持文章发布、分类标签、评论管理和后台管理，实现了从前端展示到后端接口的完整流程。</p>
+            <div class="project-tags">
+              <span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">MySQL</span><span class="tag">Redis</span>
+            </div>
+            <div class="project-highlight">
+              <svg viewBox="0 0 24 24" class="icon"><path d="m13 2-9 12h7l-1 8 9-12h-7z"/></svg>
+              <span>通过 Redis 缓存热点文章，页面加载速度提升约 40%</span>
+            </div>
+            <a href="https://github.com/yourname" target="_blank" rel="noopener" class="project-link">查看代码 <span>→</span></a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <div class="project-icon pi-2">
+                <svg viewBox="0 0 24 24" class="icon"><path d="M3 4h18v16H3z"/><path d="M3 9h18M8 9v11"/></svg>
+              </div>
+              <span class="project-time">2024.10 — 2025.01</span>
+            </div>
+            <h3>校园二手交易平台</h3>
+            <p class="project-role">前端负责人 · 3 人小组</p>
+            <p class="project-desc">面向校园用户的二手商品交易网站，支持商品发布、搜索筛选、在线留言和私信功能，主要面向移动端适配。</p>
+            <div class="project-tags">
+              <span class="tag">Vue.js</span><span class="tag">JavaScript</span><span class="tag">Node.js</span><span class="tag">MongoDB</span>
+            </div>
+            <div class="project-highlight">
+              <svg viewBox="0 0 24 24" class="icon"><path d="m13 2-9 12h7l-1 8 9-12h-7z"/></svg>
+              <span>负责 10+ 页面前端开发，响应式布局适配手机端</span>
+            </div>
+            <a href="https://github.com/yourname" target="_blank" rel="noopener" class="project-link">查看代码 <span>→</span></a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <div class="project-icon pi-3">
+                <svg viewBox="0 0 24 24" class="icon"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
+              </div>
+              <span class="project-time">2024.05 — 2024.07</span>
+            </div>
+            <h3>数据分析小工具</h3>
+            <p class="project-role">独立开发</p>
+            <p class="project-desc">基于 Python 对公开数据集进行清洗、统计与可视化，自动生成分析报表，帮助快速理解数据分布与趋势。</p>
+            <div class="project-tags">
+              <span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Matplotlib</span>
+            </div>
+            <div class="project-highlight">
+              <svg viewBox="0 0 24 24" class="icon"><path d="m13 2-9 12h7l-1 8 9-12h-7z"/></svg>
+              <span>处理 10 万+ 条数据，生成可视化图表 8 张</span>
+            </div>
+            <a href="https://github.com/yourname" target="_blank" rel="noopener" class="project-link">查看代码 <span>→</span></a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 课程 ==================== -->
+    <section class="section" id="courses">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-label">05 / COURSES</span>
+          <h2 class="section-title">上过的课程</h2>
+          <p class="section-desc">大学期间的主要课程</p>
+        </div>
+        <div class="courses-grid">
+          <div class="course-group">
+            <div class="course-group-head">
+              <span class="course-group-icon cg-1">
+                <svg viewBox="0 0 24 24" class="icon"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1 2.7 3 6 3s6-2 6-3v-5"/></svg>
+              </span>
+              <h3>专业核心课</h3>
+            </div>
+            <div class="course-tags">
+              <span class="course-tag">数据结构</span><span class="course-tag">操作系统</span><span class="course-tag">计算机网络</span><span class="course-tag">计算机组成原理</span><span class="course-tag">数据库系统原理</span><span class="course-tag">算法设计与分析</span>
+            </div>
+          </div>
+          <div class="course-group">
+            <div class="course-group-head">
+              <span class="course-group-icon cg-2">
+                <svg viewBox="0 0 24 24" class="icon"><path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="9"/></svg>
+              </span>
+              <h3>专业选修课</h3>
+            </div>
+            <div class="course-tags">
+              <span class="course-tag">Web 开发技术</span><span class="course-tag">软件工程</span><span class="course-tag">人工智能导论</span><span class="course-tag">编译原理</span><span class="course-tag">分布式系统基础</span>
+            </div>
+          </div>
+          <div class="course-group">
+            <div class="course-group-head">
+              <span class="course-group-icon cg-3">
+                <svg viewBox="0 0 24 24" class="icon"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              </span>
+              <h3>通识课</h3>
+            </div>
+            <div class="course-tags">
+              <span class="course-tag">高等数学</span><span class="course-tag">线性代数</span><span class="course-tag">概率论与数理统计</span><span class="course-tag">大学英语</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 证书与培训 ==================== -->
+    <section class="section section-alt" id="certificates">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-label">06 / CERTIFICATES</span>
+          <h2 class="section-title">证书与培训</h2>
+          <p class="section-desc">我考过的证书</p>
+        </div>
+        <div class="cert-grid">
+          <div class="cert-card">
+            <div class="cert-icon cert-icon-1">
+              <svg viewBox="0 0 24 24" class="icon"><circle cx="12" cy="8" r="6"/><path d="m8 13-2 8 6-3 6 3-2-8"/></svg>
+            </div>
+            <div class="cert-body">
+              <h3>大学英语六级（CET-6）</h3>
+              <p>教育部考试中心 · 2025.06</p>
+            </div>
+          </div>
+          <div class="cert-card">
+            <div class="cert-icon cert-icon-2">
+              <svg viewBox="0 0 24 24" class="icon"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></svg>
+            </div>
+            <div class="cert-body">
+              <h3>计算机等级考试二级（Java）</h3>
+              <p>教育部考试中心 · 2024.12</p>
+            </div>
+          </div>
+          <div class="cert-card">
+            <div class="cert-icon cert-icon-3">
+              <svg viewBox="0 0 24 24" class="icon"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h5M7 13h10M7 17h7"/></svg>
+            </div>
+            <div class="cert-body">
+              <h3>软件设计师（软考中级）</h3>
+              <p>工信部教育与考试中心 · 2025.11</p>
+            </div>
+          </div>
+          <div class="cert-card">
+            <div class="cert-icon cert-icon-4">
+              <svg viewBox="0 0 24 24" class="icon"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>
+            <div class="cert-body">
+              <h3>云计算培训结业证书</h3>
+              <p>XX 培训机构 · 2024.08</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 实习 / 校园经历（补充板块） ==================== -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-label">07 / EXPERIENCE</span>
+          <h2 class="section-title">实习与校园经历</h2>
+          <p class="section-desc">实践中的成长</p>
+        </div>
+        <div class="experience-card">
+          <div class="exp-left">
+            <div class="exp-logo">XX</div>
+            <h3>XX 科技有限公司</h3>
+            <p class="exp-role">后端开发实习生</p>
+            <p class="exp-time">2025.07 — 2025.09</p>
+          </div>
+          <div class="exp-right">
+            <ul class="exp-list">
+              <li>参与 XX 系统的接口开发，负责用户管理模块的设计与实现。</li>
+              <li>编写接口文档，配合前端完成联调，提升团队开发效率。</li>
+              <li>修复测试阶段发现的 10+ 个 bug，熟悉了完整的软件开发流程。</li>
+            </ul>
+            <p class="exp-note">* 没有实习经历的同学，可替换为实验室、课程设计、社团技术部或助教经历。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 荣誉奖项（补充板块） ==================== -->
+    <section class="section section-alt" id="awards">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-label">08 / AWARDS</span>
+          <h2 class="section-title">荣誉奖项</h2>
+          <p class="section-desc">一些小小的认可</p>
+        </div>
+        <div class="awards-grid">
+          <div class="award-card">
+            <span class="award-medal">🏆</span>
+            <div><h3>蓝桥杯省二等奖</h3><p>全国大学生软件和信息技术大赛 · 2025.04</p></div>
+          </div>
+          <div class="award-card">
+            <span class="award-medal">🎓</span>
+            <div><h3>校级三等奖学金</h3><p>XX 大学 · 2024.10</p></div>
+          </div>
+          <div class="award-card">
+            <span class="award-medal">⭐</span>
+            <div><h3>优秀学生干部</h3><p>XX 大学 · 2025.11</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 联系方式 ==================== -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <span class="section-label section-label-light">09 / CONTACT</span>
+          <h2 class="contact-title">期待与你联系</h2>
+          <p class="contact-subtitle">如果你对我的经历感兴趣，或者只是想聊聊技术，欢迎随时联系我。</p>
+          <a href="mailto:zhangsan@example.com" class="btn btn-white">给我发邮件 <span class="btn-arrow">→</span></a>
+          <div class="contact-links">
+            <a href="mailto:zhangsan@example.com" class="contact-link">
+              <svg viewBox="0 0 24 24" class="icon"><path d="M3 6h18v12H3z"/><path d="m3 7 9 6 9-6"/></svg>
+              <span>邮箱</span>
+              <strong>zhangsan@example.com</strong>
+            </a>
+            <a href="tel:13800000000" class="contact-link">
+              <svg viewBox="0 0 24 24" class="icon"><path d="M5 4h4l2 5-3 2a12 12 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+              <span>电话</span>
+              <strong>138-0000-0000</strong>
+            </a>
+            <a href="https://github.com/yourname" target="_blank" rel="noopener" class="contact-link">
+              <svg viewBox="0 0 24 24" class="icon"><path d="M12 2C6.5 2 2 6.5 2 12c0 4.4 2.9 8.2 6.8 9.5.5.1.7-.2.7-.5v-2c-2.8.6-3.4-1.2-3.4-1.2-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-4.9 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.8-2.4 4.6-4.6 4.9.4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A10 10 0 0 0 22 12c0-5.5-4.5-10-10-10z"/></svg>
+              <span>GitHub</span>
+              <strong>github.com/yourname</strong>
+            </a>
+            <div class="contact-link">
+              <svg viewBox="0 0 24 24" class="icon"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              <span>微信</span>
+              <strong>zhangsan_dev</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== 页脚 ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 张三 · 用 HTML + CSS + JavaScript 制作</p>
+      <p class="footer-note">个人介绍网站 · 课程作业</p>
+    </div>
+  </footer>
+
+  <!-- 回到顶部按钮 -->
+  <button class="back-to-top" id="backToTop" aria-label="回到顶部">
+    <svg viewBox="0 0 24 24" class="icon"><path d="m18 15-6-6-6 6"/></svg>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
