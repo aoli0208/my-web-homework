@@ -81,6 +81,18 @@
 - **说明**：添加本文档 `docs/git-history.md`，把上面的过程固化下来。
 - 随后所有提交已通过 `git push origin main` 推送到 GitHub 远程仓库。
 
+### 8. `f5e528d` — chore: 添加 .gitattributes 并补全提交记录哈希
+
+- **说明**：统一 LF 换行符，消除 Windows 下的 CRLF 警告，并保证部署脚本在 Linux 上可执行。
+
+### 9. 本次提交 — style: 添加浅粉到淡紫渐变背景并居中文字
+
+- **需求**：给 `body` 加从上到下由浅粉到淡紫的渐变背景，并让文字居中。
+- **具体改动**：
+  - `body` 加 `linear-gradient(to bottom, #ffe4ec, #e9ddff)` 与 `text-align: center`
+  - 把原本盖在 body 上的首屏、交替板块、联系区背景改为透明或半透明，让渐变真正可见
+  - 同步居中首屏标签、按钮等弹性容器，避免居中后参差不齐
+
 ## 三、提交规范说明
 
 本项目采用常见的提交类型前缀：
