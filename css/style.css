@@ -13,8 +13,6 @@
   --muted: #6b7280;
   --bg: #ffffff;
   --bg-alt: #f8fafc;
-  --gradient-start: #ffe4ec;   /* 浅粉色 */
-  --gradient-end: #e9ddff;     /* 淡紫色 */
   --border: #e5e7eb;
   --white: #ffffff;
   --shadow-sm: 0 1px 2px rgba(16, 24, 40, .05);
@@ -28,14 +26,12 @@
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
 
-html { scroll-behavior: smooth; scroll-padding-top: 80px; background: var(--gradient-start); }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
 
 body {
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
   color: var(--text);
-  background: linear-gradient(to bottom, var(--gradient-start) 0%, var(--gradient-end) 100%);
-  min-height: 100vh;
-  text-align: center;
+  background: var(--bg);
   line-height: 1.7;
   -webkit-font-smoothing: antialiased;
 }
@@ -48,12 +44,6 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 .container { width: 100%; max-width: var(--container); margin: 0 auto; padding: 0 24px; }
 
 .icon { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
-
-/* 文字居中时，同步居中原本默认靠左的弹性容器 */
-.hero-tags, .hero-actions, .hero-contact,
-.timeline-tags, .project-tags, .course-tags, .skill-list-tags {
-  justify-content: center;
-}
 
 /* ---------- 2. 顶部导航 ---------- */
 .site-header {
@@ -97,7 +87,7 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 .hero {
   position: relative; min-height: 100vh; display: flex; align-items: center;
   padding: 130px 0 90px; overflow: hidden;
-  background: transparent;
+  background: linear-gradient(180deg, #f8fbff 0%, #ffffff 100%);
 }
 .hero-bg { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
 .hero-blob { position: absolute; border-radius: 50%; filter: blur(80px); opacity: .5; }
@@ -195,7 +185,7 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 
 /* ---------- 4. 通用板块 ---------- */
 .section { padding: 100px 0; }
-.section-alt { background: rgba(255, 255, 255, .35); }
+.section-alt { background: var(--bg-alt); }
 .section-heading { text-align: center; margin-bottom: 56px; }
 .section-label {
   display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: 2px;
@@ -363,7 +353,7 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 .award-card p { font-size: 13px; color: var(--muted); margin-top: 3px; }
 
 /* ---------- 13. 联系方式 ---------- */
-.contact-section { background: transparent; }
+.contact-section { background: var(--bg-alt); }
 .contact-box {
   background: linear-gradient(135deg, #1e3a8a, #2563eb); color: #fff;
   border-radius: 24px; padding: 64px 48px; text-align: center; position: relative; overflow: hidden;
