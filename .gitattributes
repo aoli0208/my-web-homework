@@ -1,0 +1,13 @@
+# 统一换行符，避免 Windows / Linux 之间出现 LF 与 CRLF 的混乱
+* text=auto eol=lf
+
+# Shell 脚本必须使用 LF，否则在 Linux 服务器上可能无法执行
+*.sh text eol=lf
+
+# 二进制文件不做换行符转换
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary

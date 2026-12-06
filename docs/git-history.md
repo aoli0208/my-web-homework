@@ -76,9 +76,10 @@
   - 新增 `deploy/deploy.sh`：Ubuntu 环境一键部署脚本
 - **涉及文件**：3 个新增，413 行新增
 
-### 7. `xxxxxxxx` — docs: 补充 Git 提交过程记录
+### 7. `4a7b398` — docs: 补充 Git 提交过程记录
 
 - **说明**：添加本文档 `docs/git-history.md`，把上面的过程固化下来。
+- 随后所有提交已通过 `git push origin main` 推送到 GitHub 远程仓库。
 
 ## 三、提交规范说明
 
